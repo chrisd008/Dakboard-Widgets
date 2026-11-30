@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27",
+  "generated": "2026-11-30",
   "sources": {
     "Cameron": [
       "canvas",
@@ -18,7 +18,7 @@
           "teacher": "",
           "assignment": "Chapter 3 Homework 1 (Pg. 7-8)",
           "dueDate": "2026-10-27",
-          "daysOverdue": 31,
+          "daysOverdue": 34,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -30,7 +30,7 @@
           "teacher": "",
           "assignment": "Chapter 3 Homework 2 (Pg. 12-13)",
           "dueDate": "2026-10-28",
-          "daysOverdue": 30,
+          "daysOverdue": 33,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -38,35 +38,11 @@
           ]
         },
         {
-          "class": "Honors English Lang Arts 8",
-          "teacher": "",
-          "assignment": "10/28-10/29 \"The Veldt\" CR",
-          "dueDate": "2026-10-30",
-          "daysOverdue": 28,
-          "points": 10,
-          "source": "ic",
-          "keys": [
-            "ic:3903023"
-          ]
-        },
-        {
-          "class": "Physical Science",
-          "teacher": "",
-          "assignment": "Synthetic vs Natural Materials Project",
-          "dueDate": "2026-11-02",
-          "daysOverdue": 25,
-          "points": 30,
-          "source": "ic",
-          "keys": [
-            "ic:3897474"
-          ]
-        },
-        {
           "class": "Physical Science",
           "teacher": "",
           "assignment": "Chemical Reactions Lab Report",
           "dueDate": "2026-11-05",
-          "daysOverdue": 22,
+          "daysOverdue": 25,
           "points": 18,
           "source": "ic",
           "keys": [
@@ -78,7 +54,7 @@
           "teacher": "",
           "assignment": "Chapter 3 Homework 7 (Pg. 34-35)",
           "dueDate": "2026-11-06",
-          "daysOverdue": 21,
+          "daysOverdue": 24,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -90,7 +66,7 @@
           "teacher": "",
           "assignment": "11/2-11/6 First Vocab Word",
           "dueDate": "2026-11-06",
-          "daysOverdue": 21,
+          "daysOverdue": 24,
           "points": 10,
           "source": "ic",
           "keys": [
@@ -102,7 +78,7 @@
           "teacher": "",
           "assignment": "Artist Ice Cream Cones",
           "dueDate": "2026-11-06",
-          "daysOverdue": 21,
+          "daysOverdue": 24,
           "points": 20,
           "source": "ic",
           "keys": [
@@ -114,7 +90,7 @@
           "teacher": "",
           "assignment": "Chapter 3 Homework 8 (Pg. 40-41)",
           "dueDate": "2026-11-09",
-          "daysOverdue": 18,
+          "daysOverdue": 21,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -126,7 +102,7 @@
           "teacher": "",
           "assignment": "11/6 F451 Assignment 3",
           "dueDate": "2026-11-09",
-          "daysOverdue": 18,
+          "daysOverdue": 21,
           "points": 10,
           "source": "ic",
           "keys": [
@@ -138,7 +114,7 @@
           "teacher": "",
           "assignment": "Modeling Conservation WS",
           "dueDate": "2026-11-09",
-          "daysOverdue": 18,
+          "daysOverdue": 21,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -150,7 +126,7 @@
           "teacher": "",
           "assignment": "Chapter 3 Homework 9 (Pg. 44-45)",
           "dueDate": "2026-11-10",
-          "daysOverdue": 17,
+          "daysOverdue": 20,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -162,7 +138,7 @@
           "teacher": "",
           "assignment": "11/10 F451 Assignment 4 ",
           "dueDate": "2026-11-11",
-          "daysOverdue": 16,
+          "daysOverdue": 19,
           "points": 10,
           "source": "ic",
           "keys": [
@@ -174,7 +150,7 @@
           "teacher": "",
           "assignment": "Reactants, Products, and Leftovers",
           "dueDate": "2026-11-13",
-          "daysOverdue": 14,
+          "daysOverdue": 17,
           "points": 4,
           "source": "ic",
           "keys": [
@@ -186,7 +162,7 @@
           "teacher": "",
           "assignment": "11/9-11/12 Second Vocab Word",
           "dueDate": "2026-11-13",
-          "daysOverdue": 14,
+          "daysOverdue": 17,
           "points": 10,
           "source": "ic",
           "keys": [
@@ -198,19 +174,21 @@
           "teacher": "",
           "assignment": "11/11-11/12 F451 Assignment 5",
           "dueDate": "2026-11-13",
-          "daysOverdue": 14,
+          "daysOverdue": 17,
           "points": 10,
-          "source": "ic",
+          "source": "both",
           "keys": [
+            "canvas:1698764",
             "ic:3917710"
-          ]
+          ],
+          "url": "https://fhsd.instructure.com/courses/168650/assignments/1698764"
         },
         {
           "class": "Physical Science",
           "teacher": "",
           "assignment": "Balancing Equations CBN",
           "dueDate": "2026-11-16",
-          "daysOverdue": 11,
+          "daysOverdue": 14,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -222,19 +200,21 @@
           "teacher": "",
           "assignment": "11/13 F451 Assignment 6",
           "dueDate": "2026-11-16",
-          "daysOverdue": 11,
+          "daysOverdue": 14,
           "points": 10,
-          "source": "ic",
+          "source": "both",
           "keys": [
+            "canvas:1698764",
             "ic:3924098"
-          ]
+          ],
+          "url": "https://fhsd.instructure.com/courses/168650/assignments/1698764"
         },
         {
           "class": "Honors English Lang Arts 8",
           "teacher": "",
           "assignment": "11/13-11/16 Third Vocab WOrd",
           "dueDate": "2026-11-17",
-          "daysOverdue": 10,
+          "daysOverdue": 13,
           "points": 10,
           "source": "ic",
           "keys": [
@@ -246,7 +226,7 @@
           "teacher": "",
           "assignment": "One Pager",
           "dueDate": "2026-11-18",
-          "daysOverdue": 9,
+          "daysOverdue": 12,
           "points": 15,
           "source": "ic",
           "keys": [
@@ -259,7 +239,7 @@
           "teacher": "Kaitlyn Charlton",
           "assignment": "Adonde Vas Nugget 2",
           "dueDate": "2026-11-19",
-          "daysOverdue": 8,
+          "daysOverdue": 11,
           "points": 6.0,
           "url": "https://fhsd.instructure.com/courses/169339/assignments/1610850",
           "source": "both",
@@ -273,7 +253,7 @@
           "teacher": "",
           "assignment": "Conservation of Mass Color By Number",
           "dueDate": "2026-11-23",
-          "daysOverdue": 4,
+          "daysOverdue": 7,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -283,26 +263,12 @@
       ],
       "upcoming": [
         {
-          "id": 1610959,
-          "class": "Spanish I",
-          "teacher": "Kaitlyn Charlton",
-          "assignment": "DuoLingo: Week of 11/23 - 11/29",
-          "dueDate": "2026-11-29",
-          "daysUntilDue": 2,
-          "points": 4.0,
-          "url": "https://fhsd.instructure.com/courses/169339/assignments/1610959",
-          "source": "canvas",
-          "keys": [
-            "canvas:1610959"
-          ]
-        },
-        {
           "id": 1611118,
           "class": "Spanish I",
           "teacher": "Kaitlyn Charlton",
           "assignment": "Numeros Mystery Picture",
           "dueDate": "2026-11-30",
-          "daysUntilDue": 3,
+          "daysUntilDue": 0,
           "points": 30.0,
           "url": "https://fhsd.instructure.com/courses/169339/assignments/1611118",
           "source": "canvas",
@@ -316,16 +282,132 @@
           "teacher": "Kaitlyn Charlton",
           "assignment": "Las Excusas - Day 2 Slides",
           "dueDate": "2026-11-30",
-          "daysUntilDue": 3,
+          "daysUntilDue": 0,
           "points": 36.0,
           "url": "https://fhsd.instructure.com/courses/169339/assignments/1705293",
           "source": "canvas",
           "keys": [
             "canvas:1705293"
           ]
+        },
+        {
+          "id": 1706227,
+          "class": "Spanish I",
+          "teacher": "Kaitlyn Charlton",
+          "assignment": "Las Excusas - Nuggets 1 and 2",
+          "dueDate": "2026-12-02",
+          "daysUntilDue": 2,
+          "points": 12.0,
+          "url": "https://fhsd.instructure.com/courses/169339/assignments/1706227",
+          "source": "canvas",
+          "keys": [
+            "canvas:1706227"
+          ]
+        },
+        {
+          "class": "Physical Science",
+          "teacher": "",
+          "assignment": "Energy Changes Color by Number",
+          "dueDate": "2026-12-04",
+          "daysUntilDue": 4,
+          "points": 3,
+          "source": "ic",
+          "keys": [
+            "ic:3928246"
+          ]
+        },
+        {
+          "id": 1610968,
+          "class": "Spanish I",
+          "teacher": "Kaitlyn Charlton",
+          "assignment": "DuoLingo: Week of 11/30 - 12/6",
+          "dueDate": "2026-12-06",
+          "daysUntilDue": 6,
+          "points": 10.0,
+          "url": "https://fhsd.instructure.com/courses/169339/assignments/1610968",
+          "source": "canvas",
+          "keys": [
+            "canvas:1610968"
+          ]
         }
       ],
       "graded": [
+        {
+          "class": "Physical Science",
+          "teacher": "",
+          "assignment": "Synthetic vs Natural Materials Project",
+          "dateGraded": "2026-11-30",
+          "score": 5.0,
+          "possible": 30,
+          "percent": "17%",
+          "source": "ic",
+          "keys": [
+            "ic:3897474"
+          ]
+        },
+        {
+          "id": 1689346,
+          "class": "Physical Science",
+          "teacher": "Grace Hinkebein",
+          "assignment": "Synthetic Materials Choice Board - TURN IN DIGITAL WORK/CITATIONS HERE",
+          "dueDate": "",
+          "dateGraded": "2026-11-30",
+          "score": 5.0,
+          "possible": 30.0,
+          "percent": "17%",
+          "url": "https://fhsd.instructure.com/courses/169134/assignments/1689346",
+          "source": "canvas",
+          "keys": [
+            "canvas:1689346"
+          ]
+        },
+        {
+          "id": 1610959,
+          "class": "Spanish I",
+          "teacher": "Kaitlyn Charlton",
+          "assignment": "DuoLingo: Week of 11/23 - 11/29",
+          "dueDate": "2026-11-29",
+          "dateGraded": "2026-11-30",
+          "score": 0.0,
+          "possible": 4.0,
+          "percent": "0%",
+          "url": "https://fhsd.instructure.com/courses/169339/assignments/1610959",
+          "source": "canvas",
+          "keys": [
+            "canvas:1610959"
+          ]
+        },
+        {
+          "class": "Honors English Lang Arts 8",
+          "teacher": "",
+          "assignment": "10/28-10/29 \"The Veldt\" CR",
+          "dateGraded": "2026-11-29",
+          "score": 7.0,
+          "possible": 10,
+          "percent": "70%",
+          "source": "both",
+          "keys": [
+            "canvas:1697145",
+            "ic:3903023"
+          ],
+          "url": "https://fhsd.instructure.com/courses/168650/assignments/1697145"
+        },
+        {
+          "id": 1698764,
+          "class": "Honors English Lang Arts 8",
+          "teacher": "Alan Beeson",
+          "assignment": "11/13 F451 Assignment 6",
+          "dueDate": "2026-11-16",
+          "dateGraded": "2026-11-27",
+          "score": 2.0,
+          "possible": 10.0,
+          "percent": "20%",
+          "url": "https://fhsd.instructure.com/courses/168650/assignments/1698764",
+          "source": "canvas",
+          "keys": [
+            "canvas:1698764"
+          ]
+        },
         {
           "class": "Spanish I",
           "teacher": "",
@@ -437,12 +519,10 @@
           "score": 10.0,
           "possible": 10,
           "percent": "100%",
-          "source": "both",
+          "source": "ic",
           "keys": [
-            "canvas:1610956",
             "ic:3925808"
-          ],
-          "url": "https://fhsd.instructure.com/courses/169339/assignments/1610956"
+          ]
         },
         {
           "class": "Spanish I",
@@ -452,12 +532,10 @@
           "score": 46.0,
           "possible": 50,
           "percent": "92%",
-          "source": "both",
+          "source": "ic",
           "keys": [
-            "canvas:1697486",
             "ic:3912228"
-          ],
-          "url": "https://fhsd.instructure.com/courses/169339/assignments/1697486"
+          ]
         },
         {
           "class": "US History 8",
@@ -523,34 +601,6 @@
           "keys": [
             "ic:3923090"
           ]
-        },
-        {
-          "class": "Spanish I",
-          "teacher": "",
-          "assignment": "Adonde Vas - Nugget 1",
-          "dateGraded": "2026-11-22",
-          "score": 6.0,
-          "possible": 6,
-          "percent": "100%",
-          "source": "both",
-          "keys": [
-            "canvas:1610854",
-            "ic:3914962"
-          ],
-          "url": "https://fhsd.instructure.com/courses/169339/assignments/1610854"
-        },
-        {
-          "class": "Physical Science",
-          "teacher": "",
-          "assignment": "Conservation of Mass Quiz",
-          "dateGraded": "2026-11-20",
-          "score": 17.5,
-          "possible": 25,
-          "percent": "70%",
-          "source": "ic",
-          "keys": [
-            "ic:3923062"
-          ]
         }
       ]
     },
@@ -563,16 +613,45 @@
           "teacher": "Dustin Nuckolls",
           "assignment": "Clipboard Design Search",
           "dueDate": "2026-11-30",
-          "daysUntilDue": 3,
+          "daysUntilDue": 0,
           "points": 20.0,
           "url": "https://fhsd.instructure.com/courses/168655/assignments/1693426",
           "source": "canvas",
           "keys": [
             "canvas:1693426"
           ]
+        },
+        {
+          "id": 1706161,
+          "class": "Math 6",
+          "teacher": "Mallory Douglas",
+          "assignment": "Creating Tables & Graphs of Ratios",
+          "dueDate": "2026-12-01",
+          "daysUntilDue": 1,
+          "points": 4.0,
+          "url": "https://fhsd.instructure.com/courses/168890/assignments/1706161",
+          "source": "canvas",
+          "keys": [
+            "canvas:1706161"
+          ]
         }
       ],
       "graded": [
+        {
+          "class": "Math 6",
+          "teacher": "",
+          "assignment": "Turkey Coordinate Graphing",
+          "dateGraded": "2026-11-28",
+          "score": 3.0,
+          "possible": 3,
+          "percent": "100%",
+          "source": "both",
+          "keys": [
+            "canvas:1705254",
+            "ic:3926203"
+          ],
+          "url": "https://fhsd.instructure.com/courses/168890/assignments/1705254"
+        },
         {
           "class": "EXPLO 6-Industrial Tech",
           "teacher": "",
@@ -581,12 +660,10 @@
           "score": 10.0,
           "possible": 10,
           "percent": "100%",
-          "source": "both",
+          "source": "ic",
           "keys": [
-            "canvas:1693459",
             "ic:3923259"
-          ],
-          "url": "https://fhsd.instructure.com/courses/168655/assignments/1693459"
+          ]
         },
         {
           "class": "English Lang Arts 6",
@@ -604,17 +681,17 @@
         {
           "class": "Math 6",
           "teacher": "",
-          "assignment": "Turkey Coordinate Graphing",
+          "assignment": "BLOOKET--Ratios! Ratios! Ratios!",
           "dateGraded": "2026-11-24",
-          "score": 3.0,
-          "possible": 3,
-          "percent": "100%",
+          "score": 4.2,
+          "possible": 5,
+          "percent": "84%",
           "source": "both",
           "keys": [
-            "canvas:1705254",
-            "ic:3926203"
+            "canvas:1705327",
+            "ic:3927676"
           ],
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1705254"
+          "url": "https://fhsd.instructure.com/courses/168890/assignments/1705327"
         },
         {
           "class": "EXPLO 6-Industrial Tech",
@@ -648,22 +725,6 @@
           ]
         },
         {
-          "id": 1705327,
-          "class": "Math 6",
-          "teacher": "Mallory Douglas",
-          "assignment": "BLOOKET--Ratios! Ratios! Ratios!",
-          "dueDate": "2026-11-30",
-          "dateGraded": "2026-11-24",
-          "score": 4.2,
-          "possible": 5.0,
-          "percent": "84%",
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1705327",
-          "source": "canvas",
-          "keys": [
-            "canvas:1705327"
-          ]
-        },
-        {
           "class": "Math 6",
           "teacher": "",
           "assignment": "Warm Up Quiz #11",
@@ -671,12 +732,10 @@
           "score": 4.0,
           "possible": 5,
           "percent": "80%",
-          "source": "both",
+          "source": "ic",
           "keys": [
-            "canvas:1704858",
             "ic:3924781"
-          ],
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1704858"
+          ]
         },
         {
           "class": "Math 6",
@@ -686,12 +745,10 @@
           "score": 2.0,
           "possible": 2,
           "percent": "100%",
-          "source": "both",
+          "source": "ic",
           "keys": [
-            "canvas:1703025",
             "ic:3924773"
-          ],
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1703025"
+          ]
         },
         {
           "class": "Earth Science 6",
@@ -704,97 +761,6 @@
           "source": "ic",
           "keys": [
             "ic:3922340"
-          ]
-        },
-        {
-          "class": "EXPLO 6-Industrial Tech",
-          "teacher": "",
-          "assignment": "6 I.T. Safety Test",
-          "dateGraded": "2026-11-22",
-          "score": 40.0,
-          "possible": 40,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3923258"
-          ]
-        },
-        {
-          "class": "EXPLO 6-Industrial Tech",
-          "teacher": "",
-          "assignment": "Student Safety Agreement",
-          "dateGraded": "2026-11-22",
-          "score": 20.0,
-          "possible": 20,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3924366"
-          ]
-        },
-        {
-          "class": "Earth Science 6",
-          "teacher": "",
-          "assignment": "Check In Weathering & Erosion (Open Note)",
-          "dateGraded": "2026-11-20",
-          "score": 10.0,
-          "possible": 10,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3922227"
-          ]
-        },
-        {
-          "class": "EXPLO 6-Industrial Tech",
-          "teacher": "",
-          "assignment": "Edpuzzle | Eye Safety Video #1",
-          "dateGraded": "2026-11-20",
-          "score": 8.4,
-          "possible": 10,
-          "percent": "84%",
-          "source": "ic",
-          "keys": [
-            "ic:3922027"
-          ]
-        },
-        {
-          "class": "EXPLO 6-Industrial Tech",
-          "teacher": "",
-          "assignment": "Edpuzzle | Eye Safety Video #2",
-          "dateGraded": "2026-11-20",
-          "score": 3.35,
-          "possible": 5,
-          "percent": "67%",
-          "source": "ic",
-          "keys": [
-            "ic:3922026"
-          ]
-        },
-        {
-          "class": "EXPLO 6-Industrial Tech",
-          "teacher": "",
-          "assignment": "Edpuzzle | Eye Safety Video #3",
-          "dateGraded": "2026-11-20",
-          "score": 5.0,
-          "possible": 5,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3922029"
-          ]
-        },
-        {
-          "class": "EXPLO 6-Industrial Tech",
-          "teacher": "",
-          "assignment": "Eye Safety Blooket (SUBMIT SCREENSHOT)",
-          "dateGraded": "2026-11-20",
-          "score": 10.0,
-          "possible": 10,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3922931"
           ]
         }
       ]
