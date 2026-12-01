@@ -227,20 +227,6 @@
       ],
       "upcoming": [
         {
-          "id": 1611110,
-          "class": "Spanish I",
-          "teacher": "Kaitlyn Charlton",
-          "assignment": "Edpuzzle | \u00a1Cuenta! Spanish Numbers",
-          "dueDate": "2026-12-02",
-          "daysUntilDue": 1,
-          "points": 8.0,
-          "url": "https://fhsd.instructure.com/courses/169339/assignments/1611110",
-          "source": "canvas",
-          "keys": [
-            "canvas:1611110"
-          ]
-        },
-        {
           "id": 1706227,
           "class": "Spanish I",
           "teacher": "Kaitlyn Charlton",
@@ -290,6 +276,20 @@
           "source": "canvas",
           "keys": [
             "canvas:1610968"
+          ]
+        },
+        {
+          "id": 1706668,
+          "class": "Art 8",
+          "teacher": "Emily Bundy",
+          "assignment": "Principles Explosion Book",
+          "dueDate": "2026-12-11",
+          "daysUntilDue": 10,
+          "points": 0,
+          "url": "https://fhsd.instructure.com/courses/169244/assignments/1706668",
+          "source": "canvas",
+          "keys": [
+            "canvas:1706668"
           ]
         }
       ],
@@ -344,6 +344,22 @@
           "source": "ic",
           "keys": [
             "ic:3917796"
+          ]
+        },
+        {
+          "id": 1611110,
+          "class": "Spanish I",
+          "teacher": "Kaitlyn Charlton",
+          "assignment": "Edpuzzle | \u00a1Cuenta! Spanish Numbers",
+          "dueDate": "2026-12-02",
+          "dateGraded": "2026-12-01",
+          "score": 8.0,
+          "possible": 8.0,
+          "percent": "100%",
+          "url": "https://fhsd.instructure.com/courses/169339/assignments/1611110",
+          "source": "canvas",
+          "keys": [
+            "canvas:1611110"
           ]
         },
         {
