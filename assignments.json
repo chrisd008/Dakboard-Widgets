@@ -268,6 +268,20 @@
           ]
         },
         {
+          "id": 1706999,
+          "class": "Honors English Lang Arts 8",
+          "teacher": "Alan Beeson",
+          "assignment": "11/25-12/3 Movie Clips",
+          "dueDate": "2026-12-04",
+          "daysUntilDue": 2,
+          "points": 0,
+          "url": "https://fhsd.instructure.com/courses/168650/assignments/1706999",
+          "source": "canvas",
+          "keys": [
+            "canvas:1706999"
+          ]
+        },
+        {
           "class": "Physical Science",
           "teacher": "",
           "assignment": "Energy Changes Color by Number",
@@ -291,6 +305,20 @@
           "source": "canvas",
           "keys": [
             "canvas:1610968"
+          ]
+        },
+        {
+          "id": 1706997,
+          "class": "Honors English Lang Arts 8",
+          "teacher": "Alan Beeson",
+          "assignment": "12/2 Fahrenheit 451 Movie Assignment",
+          "dueDate": "2026-12-07",
+          "daysUntilDue": 5,
+          "points": 15.0,
+          "url": "https://fhsd.instructure.com/courses/168650/assignments/1706997",
+          "source": "canvas",
+          "keys": [
+            "canvas:1706997"
           ]
         },
         {
@@ -323,6 +351,19 @@
             "ic:3930486"
           ],
           "url": "https://fhsd.instructure.com/courses/169339/assignments/1611110"
+        },
+        {
+          "class": "US History 8",
+          "teacher": "",
+          "assignment": "Compromise and Constitution ?s",
+          "dateGraded": "2026-12-02",
+          "score": 10.0,
+          "possible": 10,
+          "percent": "100%",
+          "source": "ic",
+          "keys": [
+            "ic:3931230"
+          ]
         },
         {
           "class": "Art 8",
