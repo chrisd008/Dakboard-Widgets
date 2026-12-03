@@ -386,6 +386,19 @@
       ],
       "graded": [
         {
+          "class": "PE/Health 8",
+          "teacher": "",
+          "assignment": "Learning Styles- Health",
+          "dateGraded": "2026-12-03",
+          "score": 7.0,
+          "possible": 10,
+          "percent": "70%",
+          "source": "ic",
+          "keys": [
+            "ic:3926099"
+          ]
+        },
+        {
           "class": "Spanish I",
           "teacher": "",
           "assignment": "Edpuzzle | \u00a1Cuenta! Spanish Numbers",
@@ -634,7 +647,20 @@
       ]
     },
     "Zachary": {
-      "missing": [],
+      "missing": [
+        {
+          "class": "Math 6",
+          "teacher": "",
+          "assignment": "Ratio Task Cards",
+          "dueDate": "2026-11-23",
+          "daysOverdue": 10,
+          "points": 6,
+          "source": "ic",
+          "keys": [
+            "ic:3925886"
+          ]
+        }
+      ],
       "upcoming": [
         {
           "id": 1706817,
@@ -690,6 +716,19 @@
           "source": "ic",
           "keys": [
             "ic:3932197"
+          ]
+        },
+        {
+          "class": "Math 6",
+          "teacher": "",
+          "assignment": "BLOOKET--Ratios! Ratios! Ratios!",
+          "dateGraded": "2026-12-03",
+          "score": 4.2,
+          "possible": 5,
+          "percent": "84%",
+          "source": "ic",
+          "keys": [
+            "ic:3927676"
           ]
         },
         {
