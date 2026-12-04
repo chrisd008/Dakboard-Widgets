@@ -581,21 +581,36 @@
       ]
     },
     "Zachary": {
-      "missing": [
-        {
-          "class": "Math 6",
-          "teacher": "",
-          "assignment": "Ratio Task Cards",
-          "dueDate": "2026-11-23",
-          "daysOverdue": 11,
-          "points": 6,
-          "source": "ic",
-          "keys": [
-            "ic:3925886"
-          ]
-        }
-      ],
+      "missing": [],
       "upcoming": [
+        {
+          "id": 1693519,
+          "class": "Industrial Tech 6",
+          "teacher": "Dustin Nuckolls",
+          "assignment": "Week 7 grade check",
+          "dueDate": "2026-12-04",
+          "daysUntilDue": 0,
+          "points": 10.0,
+          "url": "https://fhsd.instructure.com/courses/168655/assignments/1693519",
+          "source": "canvas",
+          "keys": [
+            "canvas:1693519"
+          ]
+        },
+        {
+          "id": 1708078,
+          "class": "Industrial Tech 6",
+          "teacher": "Dustin Nuckolls",
+          "assignment": "Drill Press Blooket #2",
+          "dueDate": "2026-12-04",
+          "daysUntilDue": 0,
+          "points": 10.0,
+          "url": "https://fhsd.instructure.com/courses/168655/assignments/1708078",
+          "source": "canvas",
+          "keys": [
+            "canvas:1708078"
+          ]
+        },
         {
           "id": 1689562,
           "class": "Explo 6-Design & Modeling PLTW",
@@ -612,6 +627,21 @@
         }
       ],
       "graded": [
+        {
+          "class": "Math 6",
+          "teacher": "",
+          "assignment": "Ratio Task Cards",
+          "dateGraded": "2026-12-04",
+          "score": 5.0,
+          "possible": 6,
+          "percent": "83%",
+          "source": "both",
+          "keys": [
+            "canvas:1704326",
+            "ic:3925886"
+          ],
+          "url": "https://fhsd.instructure.com/courses/168890/assignments/1704326"
+        },
         {
           "class": "English Lang Arts 6",
           "teacher": "",
