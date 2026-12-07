@@ -741,6 +741,19 @@
         {
           "class": "Earth Science 6",
           "teacher": "",
+          "assignment": "Check In (1 Qtr Review Check In)",
+          "dateGraded": "2026-12-07",
+          "score": 8.8,
+          "possible": 10,
+          "percent": "88%",
+          "source": "ic",
+          "keys": [
+            "ic:3935084"
+          ]
+        },
+        {
+          "class": "Earth Science 6",
+          "teacher": "",
           "assignment": "Weekly Skills #7 Wayground.com(Plate Tectonics,Ero",
           "dateGraded": "2026-12-07",
           "score": 4.0,
