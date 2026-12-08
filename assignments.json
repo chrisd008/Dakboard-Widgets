@@ -576,12 +576,10 @@
           "score": 8.0,
           "possible": 8,
           "percent": "100%",
-          "source": "both",
+          "source": "ic",
           "keys": [
-            "canvas:1611110",
             "ic:3930486"
-          ],
-          "url": "https://fhsd.instructure.com/courses/169339/assignments/1611110"
+          ]
         },
         {
           "class": "US History 8",
@@ -697,6 +695,21 @@
       ],
       "graded": [
         {
+          "class": "Math 6",
+          "teacher": "",
+          "assignment": "XC--GCF Coloring Page",
+          "dateGraded": "2026-12-08",
+          "score": 0.0,
+          "possible": 0,
+          "percent": "",
+          "source": "both",
+          "keys": [
+            "canvas:1708986",
+            "ic:3935233"
+          ],
+          "url": "https://fhsd.instructure.com/courses/168890/assignments/1708986"
+        },
+        {
           "class": "Explo 6-Design & Modeling PLTW",
           "teacher": "",
           "assignment": "Skimmer Data",
@@ -710,22 +723,6 @@
             "ic:3936244"
           ],
           "url": "https://fhsd.instructure.com/courses/168710/assignments/1689562"
-        },
-        {
-          "id": 1708986,
-          "class": "Math 6",
-          "teacher": "Mallory Douglas",
-          "assignment": "XC--GCF Coloring Page",
-          "dueDate": "2026-12-07",
-          "dateGraded": "2026-12-08",
-          "score": 0.0,
-          "possible": 0,
-          "percent": "",
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1708986",
-          "source": "canvas",
-          "keys": [
-            "canvas:1708986"
-          ]
         },
         {
           "class": "Earth Science 6",
