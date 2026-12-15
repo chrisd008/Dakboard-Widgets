@@ -292,6 +292,18 @@
           ]
         },
         {
+          "class": "Art 8",
+          "teacher": "",
+          "assignment": "Clay Bell",
+          "dueDate": "2026-12-18",
+          "daysUntilDue": 3,
+          "points": 100,
+          "source": "ic",
+          "keys": [
+            "ic:3943475"
+          ]
+        },
+        {
           "id": 1709945,
           "class": "Art 8",
           "teacher": "Emily Bundy",
@@ -361,6 +373,19 @@
         }
       ],
       "graded": [
+        {
+          "class": "PE/Health 8",
+          "teacher": "",
+          "assignment": "Week 7 Participation",
+          "dateGraded": "2026-12-15",
+          "score": 8.0,
+          "possible": 8,
+          "percent": "100%",
+          "source": "ic",
+          "keys": [
+            "ic:3943576"
+          ]
+        },
         {
           "class": "Physical Science",
           "teacher": "",
@@ -683,18 +708,6 @@
       "missing": [],
       "upcoming": [
         {
-          "class": "Geography 6",
-          "teacher": "",
-          "assignment": "Mastery Connect Assessment ",
-          "dueDate": "2026-12-15",
-          "daysUntilDue": 0,
-          "points": 2,
-          "source": "ic",
-          "keys": [
-            "ic:3942735"
-          ]
-        },
-        {
           "id": 1712887,
           "class": "Math 6",
           "teacher": "Mallory Douglas",
@@ -710,6 +723,19 @@
         }
       ],
       "graded": [
+        {
+          "class": "Geography 6",
+          "teacher": "",
+          "assignment": "Mastery Connect Assessment ",
+          "dateGraded": "2026-12-15",
+          "score": 2.0,
+          "possible": 2,
+          "percent": "100%",
+          "source": "ic",
+          "keys": [
+            "ic:3942735"
+          ]
+        },
         {
           "class": "Earth Science 6",
           "teacher": "",
@@ -737,6 +763,38 @@
           "source": "canvas",
           "keys": [
             "canvas:1708984"
+          ]
+        },
+        {
+          "id": 1710000,
+          "class": "Math 6",
+          "teacher": "Mallory Douglas",
+          "assignment": "Riddle page--How's Business? (Adding Integers)",
+          "dueDate": "2026-12-14",
+          "dateGraded": "2026-12-15",
+          "score": 4.0,
+          "possible": 4.0,
+          "percent": "100%",
+          "url": "https://fhsd.instructure.com/courses/168890/assignments/1710000",
+          "source": "canvas",
+          "keys": [
+            "canvas:1710000"
+          ]
+        },
+        {
+          "id": 1710014,
+          "class": "Math 6",
+          "teacher": "Mallory Douglas",
+          "assignment": "Coordinate Graphing: Xmas Edition",
+          "dueDate": "2026-12-14",
+          "dateGraded": "2026-12-15",
+          "score": 3.0,
+          "possible": 3.0,
+          "percent": "100%",
+          "url": "https://fhsd.instructure.com/courses/168890/assignments/1710014",
+          "source": "canvas",
+          "keys": [
+            "canvas:1710014"
           ]
         },
         {
