@@ -649,20 +649,6 @@
       "missing": [],
       "upcoming": [
         {
-          "id": 1714207,
-          "class": "Math 6",
-          "teacher": "Mallory Douglas",
-          "assignment": "Chapter 3 ATA",
-          "dueDate": "2026-12-16",
-          "daysUntilDue": 0,
-          "points": 21.0,
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1714207",
-          "source": "canvas",
-          "keys": [
-            "canvas:1714207"
-          ]
-        },
-        {
           "id": 1712887,
           "class": "Math 6",
           "teacher": "Mallory Douglas",
@@ -706,6 +692,51 @@
           ]
         },
         {
+          "class": "Math 6",
+          "teacher": "",
+          "assignment": "Chapter 3 ATA",
+          "dateGraded": "2026-12-16",
+          "score": 20.0,
+          "possible": 21,
+          "percent": "95%",
+          "source": "both",
+          "keys": [
+            "canvas:1714207",
+            "ic:3945753"
+          ],
+          "url": "https://fhsd.instructure.com/courses/168890/assignments/1714207"
+        },
+        {
+          "class": "Math 6",
+          "teacher": "",
+          "assignment": "Coordinate Graphing: Xmas Edition",
+          "dateGraded": "2026-12-16",
+          "score": 3.0,
+          "possible": 3,
+          "percent": "100%",
+          "source": "both",
+          "keys": [
+            "canvas:1710014",
+            "ic:3943520"
+          ],
+          "url": "https://fhsd.instructure.com/courses/168890/assignments/1710014"
+        },
+        {
+          "class": "Math 6",
+          "teacher": "",
+          "assignment": "Riddle page--How's Business? (Adding Integers)",
+          "dateGraded": "2026-12-16",
+          "score": 4.0,
+          "possible": 4,
+          "percent": "100%",
+          "source": "both",
+          "keys": [
+            "canvas:1710000",
+            "ic:3943519"
+          ],
+          "url": "https://fhsd.instructure.com/courses/168890/assignments/1710000"
+        },
+        {
           "class": "PE/Health 6",
           "teacher": "",
           "assignment": "Week 6 & 7",
@@ -717,6 +748,21 @@
           "keys": [
             "ic:3944648"
           ]
+        },
+        {
+          "class": "Math 6",
+          "teacher": "",
+          "assignment": "I-Ready Wk of 12/7",
+          "dateGraded": "2026-12-15",
+          "score": 2.0,
+          "possible": 2,
+          "percent": "100%",
+          "source": "both",
+          "keys": [
+            "canvas:1708984",
+            "ic:3942973"
+          ],
+          "url": "https://fhsd.instructure.com/courses/168890/assignments/1708984"
         },
         {
           "class": "Geography 6",
@@ -755,54 +801,6 @@
           "source": "ic",
           "keys": [
             "ic:3943893"
-          ]
-        },
-        {
-          "id": 1708984,
-          "class": "Math 6",
-          "teacher": "Mallory Douglas",
-          "assignment": "I-Ready Wk of 12/7",
-          "dueDate": "2026-12-13",
-          "dateGraded": "2026-12-15",
-          "score": 2.0,
-          "possible": 2.0,
-          "percent": "100%",
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1708984",
-          "source": "canvas",
-          "keys": [
-            "canvas:1708984"
-          ]
-        },
-        {
-          "id": 1710000,
-          "class": "Math 6",
-          "teacher": "Mallory Douglas",
-          "assignment": "Riddle page--How's Business? (Adding Integers)",
-          "dueDate": "2026-12-14",
-          "dateGraded": "2026-12-15",
-          "score": 4.0,
-          "possible": 4.0,
-          "percent": "100%",
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1710000",
-          "source": "canvas",
-          "keys": [
-            "canvas:1710000"
-          ]
-        },
-        {
-          "id": 1710014,
-          "class": "Math 6",
-          "teacher": "Mallory Douglas",
-          "assignment": "Coordinate Graphing: Xmas Edition",
-          "dueDate": "2026-12-14",
-          "dateGraded": "2026-12-15",
-          "score": 3.0,
-          "possible": 3.0,
-          "percent": "100%",
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1710014",
-          "source": "canvas",
-          "keys": [
-            "canvas:1710014"
           ]
         },
         {
