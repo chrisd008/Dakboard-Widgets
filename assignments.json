@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "sources": {
     "Cameron": [
       "canvas",
@@ -18,7 +18,7 @@
           "teacher": "",
           "assignment": "Chapter 3 Homework 2 (Pg. 12-13)",
           "dueDate": "2026-10-28",
-          "daysOverdue": 49,
+          "daysOverdue": 50,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -30,7 +30,7 @@
           "teacher": "",
           "assignment": "Chemical Reactions Lab Report",
           "dueDate": "2026-11-05",
-          "daysOverdue": 41,
+          "daysOverdue": 42,
           "points": 18,
           "source": "ic",
           "keys": [
@@ -42,7 +42,7 @@
           "teacher": "",
           "assignment": "Chapter 3 Homework 7 (Pg. 34-35)",
           "dueDate": "2026-11-06",
-          "daysOverdue": 40,
+          "daysOverdue": 41,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -54,7 +54,7 @@
           "teacher": "",
           "assignment": "Artist Ice Cream Cones",
           "dueDate": "2026-11-06",
-          "daysOverdue": 40,
+          "daysOverdue": 41,
           "points": 20,
           "source": "ic",
           "keys": [
@@ -66,7 +66,7 @@
           "teacher": "",
           "assignment": "Chapter 3 Homework 8 (Pg. 40-41)",
           "dueDate": "2026-11-09",
-          "daysOverdue": 37,
+          "daysOverdue": 38,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -78,7 +78,7 @@
           "teacher": "",
           "assignment": "Modeling Conservation WS",
           "dueDate": "2026-11-09",
-          "daysOverdue": 37,
+          "daysOverdue": 38,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -90,7 +90,7 @@
           "teacher": "",
           "assignment": "Chapter 3 Homework 9 (Pg. 44-45)",
           "dueDate": "2026-11-10",
-          "daysOverdue": 36,
+          "daysOverdue": 37,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -102,7 +102,7 @@
           "teacher": "",
           "assignment": "Reactants, Products, and Leftovers",
           "dueDate": "2026-11-13",
-          "daysOverdue": 33,
+          "daysOverdue": 34,
           "points": 4,
           "source": "ic",
           "keys": [
@@ -114,7 +114,7 @@
           "teacher": "",
           "assignment": "Balancing Equations CBN",
           "dueDate": "2026-11-16",
-          "daysOverdue": 30,
+          "daysOverdue": 31,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -126,7 +126,7 @@
           "teacher": "",
           "assignment": "11/13-11/16 Third Vocab WOrd",
           "dueDate": "2026-11-17",
-          "daysOverdue": 29,
+          "daysOverdue": 30,
           "points": 10,
           "source": "ic",
           "keys": [
@@ -138,7 +138,7 @@
           "teacher": "",
           "assignment": "Chapter 4 Homework 7 (Pg. 36-37)",
           "dueDate": "2026-12-01",
-          "daysOverdue": 15,
+          "daysOverdue": 16,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -150,7 +150,7 @@
           "teacher": "",
           "assignment": "Chapter 4 Homework 9 (Pg. 44-46)",
           "dueDate": "2026-12-03",
-          "daysOverdue": 13,
+          "daysOverdue": 14,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -162,7 +162,7 @@
           "teacher": "",
           "assignment": "Energy Changes Color by Number",
           "dueDate": "2026-12-04",
-          "daysOverdue": 12,
+          "daysOverdue": 13,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -174,7 +174,7 @@
           "teacher": "",
           "assignment": "12/8 MLA Works Cited Exercise",
           "dueDate": "2026-12-08",
-          "daysOverdue": 8,
+          "daysOverdue": 9,
           "points": 10,
           "source": "both",
           "keys": [
@@ -188,7 +188,7 @@
           "teacher": "",
           "assignment": "Unidad 3 Paquete",
           "dueDate": "2026-12-11",
-          "daysOverdue": 5,
+          "daysOverdue": 6,
           "points": 44,
           "source": "ic",
           "keys": [
@@ -200,7 +200,7 @@
           "teacher": "",
           "assignment": "Study Island - Thermal Energy",
           "dueDate": "2026-12-14",
-          "daysOverdue": 2,
+          "daysOverdue": 3,
           "points": 3,
           "source": "ic",
           "keys": [
@@ -210,36 +210,12 @@
       ],
       "upcoming": [
         {
-          "class": "Spanish I",
-          "teacher": "",
-          "assignment": "Listening",
-          "dueDate": "2026-12-16",
-          "daysUntilDue": 0,
-          "points": 20,
-          "source": "ic",
-          "keys": [
-            "ic:3945039"
-          ]
-        },
-        {
-          "class": "Art 8",
-          "teacher": "",
-          "assignment": "Tic-Tac-Toe Clay",
-          "dueDate": "2026-12-16",
-          "daysUntilDue": 0,
-          "points": 100,
-          "source": "ic",
-          "keys": [
-            "ic:3944864"
-          ]
-        },
-        {
           "id": 1714115,
           "class": "Honors English Lang Arts 8",
           "teacher": "Alan Beeson",
           "assignment": "12/16 Plagiarism Pretest",
           "dueDate": "2026-12-17",
-          "daysUntilDue": 1,
+          "daysUntilDue": 0,
           "points": 5.0,
           "url": "https://fhsd.instructure.com/courses/168650/assignments/1714115",
           "source": "canvas",
@@ -248,23 +224,11 @@
           ]
         },
         {
-          "class": "Physical Science",
-          "teacher": "",
-          "assignment": "Q2 Test",
-          "dueDate": "2026-12-17",
-          "daysUntilDue": 1,
-          "points": 100,
-          "source": "ic",
-          "keys": [
-            "ic:3943029"
-          ]
-        },
-        {
           "class": "Spanish I",
           "teacher": "",
           "assignment": "Reading",
           "dueDate": "2026-12-17",
-          "daysUntilDue": 1,
+          "daysUntilDue": 0,
           "points": 20,
           "source": "ic",
           "keys": [
@@ -276,7 +240,7 @@
           "teacher": "",
           "assignment": "Clay Bell",
           "dueDate": "2026-12-18",
-          "daysUntilDue": 2,
+          "daysUntilDue": 1,
           "points": 100,
           "source": "ic",
           "keys": [
@@ -288,7 +252,7 @@
           "teacher": "",
           "assignment": "P.o.D. Explosion Book",
           "dueDate": "2026-12-18",
-          "daysUntilDue": 2,
+          "daysUntilDue": 1,
           "points": 100,
           "source": "ic",
           "keys": [
@@ -300,7 +264,7 @@
           "teacher": "",
           "assignment": "Printmaking",
           "dueDate": "2026-12-18",
-          "daysUntilDue": 2,
+          "daysUntilDue": 1,
           "points": 100,
           "source": "ic",
           "keys": [
@@ -313,7 +277,7 @@
           "teacher": "Emily Bundy",
           "assignment": "Clay Bell Reflection",
           "dueDate": "2026-12-22",
-          "daysUntilDue": 6,
+          "daysUntilDue": 5,
           "points": 20.0,
           "url": "https://fhsd.instructure.com/courses/169244/assignments/1709945",
           "source": "canvas",
@@ -327,7 +291,7 @@
           "teacher": "Emily Bundy",
           "assignment": "Printmaking Reflection",
           "dueDate": "2026-12-22",
-          "daysUntilDue": 6,
+          "daysUntilDue": 5,
           "points": 20.0,
           "url": "https://fhsd.instructure.com/courses/169244/assignments/1710123",
           "source": "canvas",
@@ -341,7 +305,7 @@
           "teacher": "Emily Bundy",
           "assignment": "P.O.D. Explosion Book Reflection",
           "dueDate": "2026-12-22",
-          "daysUntilDue": 6,
+          "daysUntilDue": 5,
           "points": 0,
           "url": "https://fhsd.instructure.com/courses/169244/assignments/1711568",
           "source": "canvas",
@@ -355,7 +319,7 @@
           "teacher": "Emily Bundy",
           "assignment": "Tic-Tac-Toe Reflection",
           "dueDate": "2026-12-22",
-          "daysUntilDue": 6,
+          "daysUntilDue": 5,
           "points": 0,
           "url": "https://fhsd.instructure.com/courses/169244/assignments/1713746",
           "source": "canvas",
@@ -368,7 +332,7 @@
           "teacher": "",
           "assignment": "Q2 I-Ready Lessons (3pt/lesson)",
           "dueDate": "2026-12-22",
-          "daysUntilDue": 6,
+          "daysUntilDue": 5,
           "points": 18,
           "source": "ic",
           "keys": [
@@ -380,7 +344,7 @@
           "teacher": "",
           "assignment": "Semester 1 Final",
           "dueDate": "2026-12-22",
-          "daysUntilDue": 6,
+          "daysUntilDue": 5,
           "points": 45,
           "source": "ic",
           "keys": [
@@ -392,6 +356,32 @@
         {
           "class": "Physical Science",
           "teacher": "",
+          "assignment": "Q2 Test",
+          "dateGraded": "2026-12-17",
+          "score": 90.0,
+          "possible": 100,
+          "percent": "90%",
+          "source": "ic",
+          "keys": [
+            "ic:3943029"
+          ]
+        },
+        {
+          "class": "US History 8",
+          "teacher": "",
+          "assignment": "FHSDSummative2",
+          "dateGraded": "2026-12-17",
+          "score": 7.0,
+          "possible": 8,
+          "percent": "88%",
+          "source": "ic",
+          "keys": [
+            "ic:3946729"
+          ]
+        },
+        {
+          "class": "Physical Science",
+          "teacher": "",
           "assignment": "Q2 Vocab Assignment",
           "dateGraded": "2026-12-16",
           "score": 9.0,
@@ -400,6 +390,19 @@
           "source": "ic",
           "keys": [
             "ic:3938938"
+          ]
+        },
+        {
+          "class": "Spanish I",
+          "teacher": "",
+          "assignment": "Listening",
+          "dateGraded": "2026-12-16",
+          "score": 17.0,
+          "possible": 20,
+          "percent": "85%",
+          "source": "ic",
+          "keys": [
+            "ic:3945039"
           ]
         },
         {
@@ -616,32 +619,6 @@
           "keys": [
             "ic:3941310"
           ]
-        },
-        {
-          "class": "US History 8",
-          "teacher": "",
-          "assignment": "USCFA1",
-          "dateGraded": "2026-12-09",
-          "score": 9.0,
-          "possible": 9,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3938596"
-          ]
-        },
-        {
-          "class": "US History 8",
-          "teacher": "",
-          "assignment": "Vocab Constitution",
-          "dateGraded": "2026-12-09",
-          "score": 0.0,
-          "possible": 13,
-          "percent": "0%",
-          "source": "ic",
-          "keys": [
-            "ic:3938074"
-          ]
         }
       ]
     },
@@ -649,17 +626,45 @@
       "missing": [],
       "upcoming": [
         {
-          "id": 1712887,
-          "class": "Math 6",
-          "teacher": "Mallory Douglas",
-          "assignment": "I-Ready Wk of 12/14",
-          "dueDate": "2026-12-21",
-          "daysUntilDue": 5,
-          "points": 2.0,
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1712887",
+          "id": 1693427,
+          "class": "Industrial Tech 6",
+          "teacher": "Dustin Nuckolls",
+          "assignment": "Clipboard Photo Submission",
+          "dueDate": "2026-12-18",
+          "daysUntilDue": 1,
+          "points": 30.0,
+          "url": "https://fhsd.instructure.com/courses/168655/assignments/1693427",
           "source": "canvas",
           "keys": [
-            "canvas:1712887"
+            "canvas:1693427"
+          ]
+        },
+        {
+          "id": 1693428,
+          "class": "Industrial Tech 6",
+          "teacher": "Dustin Nuckolls",
+          "assignment": "Clipboard Project Completion Self Scoring Guide",
+          "dueDate": "2026-12-18",
+          "daysUntilDue": 1,
+          "points": 100.0,
+          "url": "https://fhsd.instructure.com/courses/168655/assignments/1693428",
+          "source": "canvas",
+          "keys": [
+            "canvas:1693428"
+          ]
+        },
+        {
+          "id": 1693432,
+          "class": "Industrial Tech 6",
+          "teacher": "Dustin Nuckolls",
+          "assignment": "Clipboard project reflection",
+          "dueDate": "2026-12-18",
+          "daysUntilDue": 1,
+          "points": 45.0,
+          "url": "https://fhsd.instructure.com/courses/168655/assignments/1693432",
+          "source": "canvas",
+          "keys": [
+            "canvas:1693432"
           ]
         },
         {
@@ -667,13 +672,27 @@
           "class": "English Lang Arts 6",
           "teacher": "Laurie Wilmoth",
           "assignment": "*A Long Walk to Water Expository Essay",
-          "dueDate": "2026-12-21",
-          "daysUntilDue": 5,
+          "dueDate": "2026-12-18",
+          "daysUntilDue": 1,
           "points": 10.0,
           "url": "https://fhsd.instructure.com/courses/168676/assignments/1712981",
           "source": "canvas",
           "keys": [
             "canvas:1712981"
+          ]
+        },
+        {
+          "id": 1712887,
+          "class": "Math 6",
+          "teacher": "Mallory Douglas",
+          "assignment": "I-Ready Wk of 12/14",
+          "dueDate": "2026-12-21",
+          "daysUntilDue": 4,
+          "points": 2.0,
+          "url": "https://fhsd.instructure.com/courses/168890/assignments/1712887",
+          "source": "canvas",
+          "keys": [
+            "canvas:1712887"
           ]
         }
       ],
@@ -853,32 +872,6 @@
           "source": "ic",
           "keys": [
             "ic:3939698"
-          ]
-        },
-        {
-          "class": "Geography 6",
-          "teacher": "",
-          "assignment": "Sub Work (Map, WW1 Intro, Immigration)",
-          "dateGraded": "2026-12-09",
-          "score": 10.0,
-          "possible": 10,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3937829"
-          ]
-        },
-        {
-          "class": "Geography 6",
-          "teacher": "",
-          "assignment": "Castle Project",
-          "dateGraded": "2026-12-09",
-          "score": 10.0,
-          "possible": 10,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3938496"
           ]
         }
       ]
