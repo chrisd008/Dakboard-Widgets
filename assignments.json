@@ -224,18 +224,6 @@
           ]
         },
         {
-          "class": "Spanish I",
-          "teacher": "",
-          "assignment": "Reading",
-          "dueDate": "2026-12-17",
-          "daysUntilDue": 0,
-          "points": 20,
-          "source": "ic",
-          "keys": [
-            "ic:3945047"
-          ]
-        },
-        {
           "class": "Art 8",
           "teacher": "",
           "assignment": "Clay Bell",
@@ -364,6 +352,19 @@
           "source": "ic",
           "keys": [
             "ic:3943029"
+          ]
+        },
+        {
+          "class": "Spanish I",
+          "teacher": "",
+          "assignment": "Reading",
+          "dateGraded": "2026-12-17",
+          "score": 17.0,
+          "possible": 20,
+          "percent": "85%",
+          "source": "ic",
+          "keys": [
+            "ic:3945047"
           ]
         },
         {
@@ -697,6 +698,21 @@
         }
       ],
       "graded": [
+        {
+          "class": "Explo 6-Design & Modeling PLTW",
+          "teacher": "",
+          "assignment": "Puzzle Block",
+          "dateGraded": "2026-12-17",
+          "score": 100.0,
+          "possible": 100,
+          "percent": "100%",
+          "source": "both",
+          "keys": [
+            "canvas:1689560",
+            "ic:3946959"
+          ],
+          "url": "https://fhsd.instructure.com/courses/168710/assignments/1689560"
+        },
         {
           "class": "Earth Science 6",
           "teacher": "",
