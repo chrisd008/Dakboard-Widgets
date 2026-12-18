@@ -640,20 +640,6 @@
       "missing": [],
       "upcoming": [
         {
-          "id": 1693428,
-          "class": "Industrial Tech 6",
-          "teacher": "Dustin Nuckolls",
-          "assignment": "Clipboard Project Completion Self Scoring Guide",
-          "dueDate": "2026-12-18",
-          "daysUntilDue": 0,
-          "points": 100.0,
-          "url": "https://fhsd.instructure.com/courses/168655/assignments/1693428",
-          "source": "canvas",
-          "keys": [
-            "canvas:1693428"
-          ]
-        },
-        {
           "id": 1693432,
           "class": "Industrial Tech 6",
           "teacher": "Dustin Nuckolls",
@@ -693,6 +679,18 @@
           "source": "canvas",
           "keys": [
             "canvas:1714550"
+          ]
+        },
+        {
+          "class": "Math 6",
+          "teacher": "",
+          "assignment": "Chapter 3 Test",
+          "dueDate": "2026-12-18",
+          "daysUntilDue": 0,
+          "points": 21,
+          "source": "ic",
+          "keys": [
+            "ic:3946958"
           ]
         },
         {
@@ -749,10 +747,10 @@
           "percent": "95%",
           "source": "both",
           "keys": [
-            "canvas:1714207",
+            "canvas:1714471",
             "ic:3945753"
           ],
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1714207"
+          "url": "https://fhsd.instructure.com/courses/168890/assignments/1714471"
         },
         {
           "class": "Math 6",
