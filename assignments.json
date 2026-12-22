@@ -702,12 +702,10 @@
           "score": 3.0,
           "possible": 3,
           "percent": "100%",
-          "source": "both",
+          "source": "ic",
           "keys": [
-            "canvas:1710014",
             "ic:3943520"
-          ],
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1710014"
+          ]
         },
         {
           "class": "Math 6",
@@ -717,12 +715,10 @@
           "score": 4.0,
           "possible": 4,
           "percent": "100%",
-          "source": "both",
+          "source": "ic",
           "keys": [
-            "canvas:1710000",
             "ic:3943519"
-          ],
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1710000"
+          ]
         },
         {
           "class": "PE/Health 6",
