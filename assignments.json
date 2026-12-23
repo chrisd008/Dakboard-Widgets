@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "sources": {
     "Cameron": [
       "canvas",
@@ -12,574 +12,62 @@
   },
   "students": {
     "Cameron": {
-      "missing": [
-        {
-          "class": "Algebra I",
-          "teacher": "",
-          "assignment": "Chapter 3 Homework 2 (Pg. 12-13)",
-          "dueDate": "2026-10-28",
-          "daysOverdue": 55,
-          "points": 3,
-          "source": "ic",
-          "keys": [
-            "ic:3898865"
-          ]
-        },
-        {
-          "class": "Physical Science",
-          "teacher": "",
-          "assignment": "Chemical Reactions Lab Report",
-          "dueDate": "2026-11-05",
-          "daysOverdue": 47,
-          "points": 18,
-          "source": "ic",
-          "keys": [
-            "ic:3908346"
-          ]
-        },
-        {
-          "class": "Algebra I",
-          "teacher": "",
-          "assignment": "Chapter 3 Homework 7 (Pg. 34-35)",
-          "dueDate": "2026-11-06",
-          "daysOverdue": 46,
-          "points": 3,
-          "source": "ic",
-          "keys": [
-            "ic:3913332"
-          ]
-        },
-        {
-          "class": "Algebra I",
-          "teacher": "",
-          "assignment": "Chapter 3 Homework 8 (Pg. 40-41)",
-          "dueDate": "2026-11-09",
-          "daysOverdue": 43,
-          "points": 3,
-          "source": "ic",
-          "keys": [
-            "ic:3913334"
-          ]
-        },
-        {
-          "class": "Physical Science",
-          "teacher": "",
-          "assignment": "Modeling Conservation WS",
-          "dueDate": "2026-11-09",
-          "daysOverdue": 43,
-          "points": 3,
-          "source": "ic",
-          "keys": [
-            "ic:3903206"
-          ]
-        },
-        {
-          "class": "Algebra I",
-          "teacher": "",
-          "assignment": "Chapter 3 Homework 9 (Pg. 44-45)",
-          "dueDate": "2026-11-10",
-          "daysOverdue": 42,
-          "points": 3,
-          "source": "ic",
-          "keys": [
-            "ic:3913336"
-          ]
-        },
-        {
-          "class": "Physical Science",
-          "teacher": "",
-          "assignment": "Reactants, Products, and Leftovers",
-          "dueDate": "2026-11-13",
-          "daysOverdue": 39,
-          "points": 4,
-          "source": "ic",
-          "keys": [
-            "ic:3914927"
-          ]
-        },
-        {
-          "class": "Physical Science",
-          "teacher": "",
-          "assignment": "Balancing Equations CBN",
-          "dueDate": "2026-11-16",
-          "daysOverdue": 36,
-          "points": 3,
-          "source": "ic",
-          "keys": [
-            "ic:3912370"
-          ]
-        },
-        {
-          "class": "Honors English Lang Arts 8",
-          "teacher": "",
-          "assignment": "11/13-11/16 Third Vocab WOrd",
-          "dueDate": "2026-11-17",
-          "daysOverdue": 35,
-          "points": 10,
-          "source": "ic",
-          "keys": [
-            "ic:3924103"
-          ]
-        },
-        {
-          "class": "Algebra I",
-          "teacher": "",
-          "assignment": "Chapter 4 Homework 7 (Pg. 36-37)",
-          "dueDate": "2026-12-01",
-          "daysOverdue": 21,
-          "points": 3,
-          "source": "ic",
-          "keys": [
-            "ic:3933039"
-          ]
-        },
-        {
-          "class": "Algebra I",
-          "teacher": "",
-          "assignment": "Chapter 4 Homework 9 (Pg. 44-46)",
-          "dueDate": "2026-12-03",
-          "daysOverdue": 19,
-          "points": 3,
-          "source": "ic",
-          "keys": [
-            "ic:3933041"
-          ]
-        },
-        {
-          "class": "Physical Science",
-          "teacher": "",
-          "assignment": "Energy Changes Color by Number",
-          "dueDate": "2026-12-04",
-          "daysOverdue": 18,
-          "points": 3,
-          "source": "ic",
-          "keys": [
-            "ic:3928246"
-          ]
-        },
-        {
-          "class": "Honors English Lang Arts 8",
-          "teacher": "",
-          "assignment": "12/8 MLA Works Cited Exercise",
-          "dueDate": "2026-12-08",
-          "daysOverdue": 14,
-          "points": 10,
-          "source": "ic",
-          "keys": [
-            "ic:3941313"
-          ]
-        },
-        {
-          "class": "Spanish I",
-          "teacher": "",
-          "assignment": "Unidad 3 Paquete",
-          "dueDate": "2026-12-11",
-          "daysOverdue": 11,
-          "points": 44,
-          "source": "ic",
-          "keys": [
-            "ic:3942899"
-          ]
-        },
-        {
-          "class": "Physical Science",
-          "teacher": "",
-          "assignment": "Study Island - Thermal Energy",
-          "dueDate": "2026-12-14",
-          "daysOverdue": 8,
-          "points": 3,
-          "source": "ic",
-          "keys": [
-            "ic:3935044"
-          ]
-        }
-      ],
-      "upcoming": [
-        {
-          "id": 1709945,
-          "class": "Art 8",
-          "teacher": "Emily Bundy",
-          "assignment": "Clay Bell Reflection",
-          "dueDate": "2026-12-22",
-          "daysUntilDue": 0,
-          "points": 20.0,
-          "url": "https://fhsd.instructure.com/courses/169244/assignments/1709945",
-          "source": "canvas",
-          "keys": [
-            "canvas:1709945"
-          ]
-        },
-        {
-          "id": 1710123,
-          "class": "Art 8",
-          "teacher": "Emily Bundy",
-          "assignment": "Printmaking Reflection",
-          "dueDate": "2026-12-22",
-          "daysUntilDue": 0,
-          "points": 20.0,
-          "url": "https://fhsd.instructure.com/courses/169244/assignments/1710123",
-          "source": "canvas",
-          "keys": [
-            "canvas:1710123"
-          ]
-        },
-        {
-          "id": 1711568,
-          "class": "Art 8",
-          "teacher": "Emily Bundy",
-          "assignment": "P.O.D. Explosion Book Reflection",
-          "dueDate": "2026-12-22",
-          "daysUntilDue": 0,
-          "points": 0,
-          "url": "https://fhsd.instructure.com/courses/169244/assignments/1711568",
-          "source": "canvas",
-          "keys": [
-            "canvas:1711568"
-          ]
-        },
-        {
-          "id": 1713746,
-          "class": "Art 8",
-          "teacher": "Emily Bundy",
-          "assignment": "Tic-Tac-Toe Reflection",
-          "dueDate": "2026-12-22",
-          "daysUntilDue": 0,
-          "points": 0,
-          "url": "https://fhsd.instructure.com/courses/169244/assignments/1713746",
-          "source": "canvas",
-          "keys": [
-            "canvas:1713746"
-          ]
-        },
-        {
-          "id": 1715825,
-          "class": "Art 8",
-          "teacher": "Emily Bundy",
-          "assignment": "Final Portfolio",
-          "dueDate": "2026-12-22",
-          "daysUntilDue": 0,
-          "points": 100.0,
-          "url": "https://fhsd.instructure.com/courses/169244/assignments/1715825",
-          "source": "both",
-          "keys": [
-            "canvas:1715825",
-            "ic:3951467"
-          ]
-        },
-        {
-          "class": "Math 8",
-          "teacher": "",
-          "assignment": "Q2 I-Ready Lessons (3pt/lesson)",
-          "dueDate": "2026-12-22",
-          "daysUntilDue": 0,
-          "points": 21,
-          "source": "ic",
-          "keys": [
-            "ic:3902515"
-          ]
-        }
-      ],
+      "missing": [],
+      "upcoming": [],
       "graded": [
         {
-          "class": "Art 8",
-          "teacher": "",
-          "assignment": "Clay Bell",
-          "dateGraded": "2026-12-22",
-          "score": 95.0,
-          "possible": 100,
-          "percent": "95%",
-          "source": "ic",
-          "keys": [
-            "ic:3943475"
-          ]
-        },
-        {
-          "class": "Art 8",
-          "teacher": "",
-          "assignment": "Tic-Tac-Toe Clay",
-          "dateGraded": "2026-12-22",
-          "score": 95.0,
-          "possible": 100,
-          "percent": "95%",
-          "source": "ic",
-          "keys": [
-            "ic:3944864"
-          ]
-        },
-        {
-          "class": "Art 8",
-          "teacher": "",
-          "assignment": "P.o.D. Explosion Book",
-          "dateGraded": "2026-12-22",
-          "score": 65.0,
-          "possible": 100,
-          "percent": "65%",
-          "source": "ic",
-          "keys": [
-            "ic:3944860"
-          ]
-        },
-        {
-          "class": "Art 8",
-          "teacher": "",
-          "assignment": "Artist Ice Cream Cones",
-          "dateGraded": "2026-12-21",
-          "score": 10.0,
-          "possible": 20,
-          "percent": "50%",
-          "source": "ic",
-          "keys": [
-            "ic:3919078"
-          ]
-        },
-        {
+          "id": 1611122,
           "class": "Spanish I",
-          "teacher": "",
+          "teacher": "Kaitlyn Charlton",
           "assignment": "Numeros, Dias, y Meses INB 1",
+          "dueDate": "2026-12-04",
           "dateGraded": "2026-12-21",
           "score": 13.0,
-          "possible": 14,
+          "possible": 14.0,
           "percent": "93%",
-          "source": "both",
+          "url": "https://fhsd.instructure.com/courses/169339/assignments/1611122",
+          "source": "canvas",
           "keys": [
-            "canvas:1611122",
-            "ic:3950491"
-          ],
-          "url": "https://fhsd.instructure.com/courses/169339/assignments/1611122"
-        },
-        {
-          "class": "Art 8",
-          "teacher": "",
-          "assignment": "Printmaking",
-          "dateGraded": "2026-12-21",
-          "score": 50.0,
-          "possible": 50,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3944832"
-          ]
-        },
-        {
-          "class": "Algebra I",
-          "teacher": "",
-          "assignment": "Chapter 4 Test",
-          "dateGraded": "2026-12-18",
-          "score": 63.0,
-          "possible": 80,
-          "percent": "79%",
-          "source": "ic",
-          "keys": [
-            "ic:3942545"
-          ]
-        },
-        {
-          "class": "Physical Science",
-          "teacher": "",
-          "assignment": "Q2 Test",
-          "dateGraded": "2026-12-17",
-          "score": 90.0,
-          "possible": 100,
-          "percent": "90%",
-          "source": "ic",
-          "keys": [
-            "ic:3943029"
-          ]
-        },
-        {
-          "class": "Spanish I",
-          "teacher": "",
-          "assignment": "Reading",
-          "dateGraded": "2026-12-17",
-          "score": 17.0,
-          "possible": 20,
-          "percent": "85%",
-          "source": "ic",
-          "keys": [
-            "ic:3945047"
-          ]
-        },
-        {
-          "class": "US History 8",
-          "teacher": "",
-          "assignment": "FHSDSummative2",
-          "dateGraded": "2026-12-17",
-          "score": 7.0,
-          "possible": 8,
-          "percent": "88%",
-          "source": "ic",
-          "keys": [
-            "ic:3946729"
-          ]
-        },
-        {
-          "class": "Physical Science",
-          "teacher": "",
-          "assignment": "Q2 Vocab Assignment",
-          "dateGraded": "2026-12-16",
-          "score": 9.0,
-          "possible": 12,
-          "percent": "75%",
-          "source": "ic",
-          "keys": [
-            "ic:3938938"
-          ]
-        },
-        {
-          "class": "Spanish I",
-          "teacher": "",
-          "assignment": "Listening",
-          "dateGraded": "2026-12-16",
-          "score": 17.0,
-          "possible": 20,
-          "percent": "85%",
-          "source": "ic",
-          "keys": [
-            "ic:3945039"
-          ]
-        },
-        {
-          "class": "Spanish I",
-          "teacher": "",
-          "assignment": "Adonde Vas Nugget 2",
-          "dateGraded": "2026-12-16",
-          "score": 6.0,
-          "possible": 6,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3920961"
-          ]
-        },
-        {
-          "class": "Spanish I",
-          "teacher": "",
-          "assignment": "Las Excusas - Day 2 Slides",
-          "dateGraded": "2026-12-16",
-          "score": 36.0,
-          "possible": 36,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3930485"
-          ]
-        },
-        {
-          "class": "Spanish I",
-          "teacher": "",
-          "assignment": "Las Excusas - Day 1 Slides",
-          "dateGraded": "2026-12-16",
-          "score": 20.0,
-          "possible": 20,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3927944"
-          ]
-        },
-        {
-          "class": "Spanish I",
-          "teacher": "",
-          "assignment": "Numbers - Progressive Mystery Picture",
-          "dateGraded": "2026-12-16",
-          "score": 20.0,
-          "possible": 20,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3926415"
-          ]
-        },
-        {
-          "class": "Spanish I",
-          "teacher": "",
-          "assignment": "Numeros Mystery Picture",
-          "dateGraded": "2026-12-16",
-          "score": 30.0,
-          "possible": 30,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3927943"
-          ]
-        },
-        {
-          "class": "PE/Health 8",
-          "teacher": "",
-          "assignment": "Week 7 Participation",
-          "dateGraded": "2026-12-15",
-          "score": 8.0,
-          "possible": 8,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3943576"
-          ]
-        },
-        {
-          "class": "Physical Science",
-          "teacher": "",
-          "assignment": "Synthetic vs Natural Materials Project",
-          "dateGraded": "2026-12-15",
-          "score": 30.0,
-          "possible": 30,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3897474"
+            "canvas:1611122"
           ]
         }
       ]
     },
     "Zachary": {
       "missing": [],
-      "upcoming": [
-        {
-          "id": 1718297,
-          "class": "Math 6",
-          "teacher": "Mallory Douglas",
-          "assignment": "Warm Up Quiz #12",
-          "dueDate": "2026-12-22",
-          "daysUntilDue": 0,
-          "points": 5.0,
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1718297",
-          "source": "both",
-          "keys": [
-            "canvas:1718297",
-            "ic:3951155"
-          ]
-        }
-      ],
+      "upcoming": [],
       "graded": [
         {
-          "class": "EXPLO 6-Industrial Tech",
-          "teacher": "",
-          "assignment": "Clipboard Photo Submission",
-          "dateGraded": "2026-12-22",
-          "score": 30.0,
-          "possible": 30,
-          "percent": "100%",
-          "source": "both",
-          "keys": [
-            "canvas:1693427",
-            "ic:3949314"
-          ],
-          "url": "https://fhsd.instructure.com/courses/168655/assignments/1693427"
-        },
-        {
+          "id": 1714550,
           "class": "English Lang Arts 6",
-          "teacher": "",
+          "teacher": "Laurie Wilmoth",
           "assignment": "A Long Walk to Water-Final Draft ",
+          "dueDate": "2026-12-18",
           "dateGraded": "2026-12-22",
           "score": 12.0,
-          "possible": 15,
+          "possible": 15.0,
           "percent": "80%",
-          "source": "both",
+          "url": "https://fhsd.instructure.com/courses/168676/assignments/1714550",
+          "source": "canvas",
           "keys": [
-            "canvas:1714550",
-            "ic:3950147"
-          ],
-          "url": "https://fhsd.instructure.com/courses/168676/assignments/1714550"
+            "canvas:1714550"
+          ]
+        },
+        {
+          "id": 1693427,
+          "class": "Industrial Tech 6",
+          "teacher": "Dustin Nuckolls",
+          "assignment": "Clipboard Photo Submission",
+          "dueDate": "2026-12-18",
+          "dateGraded": "2026-12-22",
+          "score": 30.0,
+          "possible": 30.0,
+          "percent": "100%",
+          "url": "https://fhsd.instructure.com/courses/168655/assignments/1693427",
+          "source": "canvas",
+          "keys": [
+            "canvas:1693427"
+          ]
         },
         {
           "id": 1693428,
@@ -598,191 +86,51 @@
           ]
         },
         {
+          "id": 1712887,
           "class": "Math 6",
-          "teacher": "",
+          "teacher": "Mallory Douglas",
           "assignment": "I-Ready Wk of 12/14",
+          "dueDate": "2026-12-21",
           "dateGraded": "2026-12-21",
           "score": 2.0,
-          "possible": 2,
+          "possible": 2.0,
           "percent": "100%",
-          "source": "both",
+          "url": "https://fhsd.instructure.com/courses/168890/assignments/1712887",
+          "source": "canvas",
           "keys": [
-            "canvas:1712887",
-            "ic:3950364"
-          ],
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1712887"
-        },
-        {
-          "class": "PE/Health 6",
-          "teacher": "",
-          "assignment": "Week 8",
-          "dateGraded": "2026-12-21",
-          "score": 15.0,
-          "possible": 15,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3950614"
+            "canvas:1712887"
           ]
         },
         {
-          "class": "Earth Science 6",
-          "teacher": "",
-          "assignment": "Weekly Skills #8 (wayground.com)",
-          "dateGraded": "2026-12-21",
-          "score": 4.0,
-          "possible": 3,
-          "percent": "133%",
-          "source": "ic",
-          "keys": [
-            "ic:3949971"
-          ]
-        },
-        {
-          "class": "Earth Science 6",
-          "teacher": "",
-          "assignment": "Check In Fossils & Dating",
-          "dateGraded": "2026-12-21",
-          "score": 9.6,
-          "possible": 10,
-          "percent": "96%",
-          "source": "ic",
-          "keys": [
-            "ic:3949957"
-          ]
-        },
-        {
+          "id": 1714471,
           "class": "Math 6",
-          "teacher": "",
+          "teacher": "Mallory Douglas",
           "assignment": "Chapter 3 Test",
-          "dateGraded": "2026-12-21",
+          "dueDate": "2026-12-18",
+          "dateGraded": "2026-12-18",
           "score": 21.0,
-          "possible": 21,
+          "possible": 21.0,
           "percent": "100%",
-          "source": "both",
+          "url": "https://fhsd.instructure.com/courses/168890/assignments/1714471",
+          "source": "canvas",
           "keys": [
-            "canvas:1714471",
-            "ic:3946958"
-          ],
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1714471"
+            "canvas:1714471"
+          ]
         },
         {
+          "id": 1689560,
           "class": "Explo 6-Design & Modeling PLTW",
-          "teacher": "",
+          "teacher": "Christopher Silzle",
           "assignment": "Puzzle Block",
+          "dueDate": "2026-12-22",
           "dateGraded": "2026-12-17",
           "score": 100.0,
-          "possible": 100,
+          "possible": 100.0,
           "percent": "100%",
-          "source": "both",
+          "url": "https://fhsd.instructure.com/courses/168710/assignments/1689560",
+          "source": "canvas",
           "keys": [
-            "canvas:1689560",
-            "ic:3946959"
-          ],
-          "url": "https://fhsd.instructure.com/courses/168710/assignments/1689560"
-        },
-        {
-          "class": "Earth Science 6",
-          "teacher": "",
-          "assignment": "CSA 2 Qtr ",
-          "dateGraded": "2026-12-16",
-          "score": 8.0,
-          "possible": 8,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3944473"
-          ]
-        },
-        {
-          "class": "Math 6",
-          "teacher": "",
-          "assignment": "Coordinate Graphing: Xmas Edition",
-          "dateGraded": "2026-12-16",
-          "score": 3.0,
-          "possible": 3,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3943520"
-          ]
-        },
-        {
-          "class": "Math 6",
-          "teacher": "",
-          "assignment": "Riddle page--How's Business? (Adding Integers)",
-          "dateGraded": "2026-12-16",
-          "score": 4.0,
-          "possible": 4,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3943519"
-          ]
-        },
-        {
-          "class": "PE/Health 6",
-          "teacher": "",
-          "assignment": "Week 6 & 7",
-          "dateGraded": "2026-12-16",
-          "score": 30.0,
-          "possible": 30,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3944648"
-          ]
-        },
-        {
-          "class": "Math 6",
-          "teacher": "",
-          "assignment": "I-Ready Wk of 12/7",
-          "dateGraded": "2026-12-15",
-          "score": 2.0,
-          "possible": 2,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3942973"
-          ]
-        },
-        {
-          "class": "Geography 6",
-          "teacher": "",
-          "assignment": "Mastery Connect Assessment ",
-          "dateGraded": "2026-12-15",
-          "score": 2.0,
-          "possible": 2,
-          "percent": "100%",
-          "source": "ic",
-          "keys": [
-            "ic:3942735"
-          ]
-        },
-        {
-          "class": "Earth Science 6",
-          "teacher": "",
-          "assignment": "Weekly Skills 7.2 Relative Age & Law of Superposit",
-          "dateGraded": "2026-12-15",
-          "score": 4.0,
-          "possible": 3,
-          "percent": "133%",
-          "source": "ic",
-          "keys": [
-            "ic:3940420"
-          ]
-        },
-        {
-          "class": "English Lang Arts 6",
-          "teacher": "",
-          "assignment": "Edpuzzle | MLA - Citations/References",
-          "dateGraded": "2026-12-15",
-          "score": 6.3,
-          "possible": 10,
-          "percent": "63%",
-          "source": "ic",
-          "keys": [
-            "ic:3943893"
+            "canvas:1689560"
           ]
         }
       ]
