@@ -100,22 +100,6 @@
           "keys": [
             "canvas:1712887"
           ]
-        },
-        {
-          "id": 1714471,
-          "class": "Math 6",
-          "teacher": "Mallory Douglas",
-          "assignment": "Chapter 3 Test",
-          "dueDate": "2026-12-18",
-          "dateGraded": "2026-12-18",
-          "score": 21.0,
-          "possible": 21.0,
-          "percent": "100%",
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1714471",
-          "source": "canvas",
-          "keys": [
-            "canvas:1714471"
-          ]
         }
       ]
     }
