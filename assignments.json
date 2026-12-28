@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-28",
   "sources": {
     "Cameron": [
       "canvas",
@@ -14,24 +14,7 @@
     "Cameron": {
       "missing": [],
       "upcoming": [],
-      "graded": [
-        {
-          "id": 1611122,
-          "class": "Spanish I",
-          "teacher": "Kaitlyn Charlton",
-          "assignment": "Numeros, Dias, y Meses INB 1",
-          "dueDate": "2026-12-04",
-          "dateGraded": "2026-12-21",
-          "score": 13.0,
-          "possible": 14.0,
-          "percent": "93%",
-          "url": "https://fhsd.instructure.com/courses/169339/assignments/1611122",
-          "source": "canvas",
-          "keys": [
-            "canvas:1611122"
-          ]
-        }
-      ]
+      "graded": []
     },
     "Zachary": {
       "missing": [],
@@ -83,22 +66,6 @@
           "source": "canvas",
           "keys": [
             "canvas:1693428"
-          ]
-        },
-        {
-          "id": 1712887,
-          "class": "Math 6",
-          "teacher": "Mallory Douglas",
-          "assignment": "I-Ready Wk of 12/14",
-          "dueDate": "2026-12-21",
-          "dateGraded": "2026-12-21",
-          "score": 2.0,
-          "possible": 2.0,
-          "percent": "100%",
-          "url": "https://fhsd.instructure.com/courses/168890/assignments/1712887",
-          "source": "canvas",
-          "keys": [
-            "canvas:1712887"
           ]
         }
       ]
