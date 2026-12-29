@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "sources": {
     "Cameron": [
       "canvas",
@@ -19,56 +19,7 @@
     "Zachary": {
       "missing": [],
       "upcoming": [],
-      "graded": [
-        {
-          "id": 1714550,
-          "class": "English Lang Arts 6",
-          "teacher": "Laurie Wilmoth",
-          "assignment": "A Long Walk to Water-Final Draft ",
-          "dueDate": "2026-12-18",
-          "dateGraded": "2026-12-22",
-          "score": 12.0,
-          "possible": 15.0,
-          "percent": "80%",
-          "url": "https://fhsd.instructure.com/courses/168676/assignments/1714550",
-          "source": "canvas",
-          "keys": [
-            "canvas:1714550"
-          ]
-        },
-        {
-          "id": 1693427,
-          "class": "Industrial Tech 6",
-          "teacher": "Dustin Nuckolls",
-          "assignment": "Clipboard Photo Submission",
-          "dueDate": "2026-12-18",
-          "dateGraded": "2026-12-22",
-          "score": 30.0,
-          "possible": 30.0,
-          "percent": "100%",
-          "url": "https://fhsd.instructure.com/courses/168655/assignments/1693427",
-          "source": "canvas",
-          "keys": [
-            "canvas:1693427"
-          ]
-        },
-        {
-          "id": 1693428,
-          "class": "Industrial Tech 6",
-          "teacher": "Dustin Nuckolls",
-          "assignment": "Clipboard Project Completion Self Scoring Guide",
-          "dueDate": "2026-12-18",
-          "dateGraded": "2026-12-22",
-          "score": 100.0,
-          "possible": 100.0,
-          "percent": "100%",
-          "url": "https://fhsd.instructure.com/courses/168655/assignments/1693428",
-          "source": "canvas",
-          "keys": [
-            "canvas:1693428"
-          ]
-        }
-      ]
+      "graded": []
     }
   }
 }
